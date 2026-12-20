@@ -79,10 +79,8 @@ If you're curious about what I changed, try a Race with just **Fix Taken Out** a
 | Eliminator | On | On | On |
 | Crash | Stock | Stock | Stock |
 
-¹ If you go from Race, Road Rage, Burning Lap or Eliminator into Traffic Attack, traffic checking can stay disabled. If that happens, turn off **Disable Traffic Check - Regular modes only** and restart the game.
-
 ## What's next?
 
-Right now, if I turn off traffic checking, I sometimes see rivals drive straight into the back of a traffic car. They already dodge oncoming traffic pretty well, so I'd like to figure out how to get them to do the same with cars going their way.
+Cooking things 👀
 
 If something goes wrong, let me know which track and car you were using, your PCSX2 version and which patches you had on. If it happened after switching events, tell me which event you played first. That helps me reproduce it.
