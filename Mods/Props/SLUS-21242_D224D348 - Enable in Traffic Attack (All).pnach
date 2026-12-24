@@ -1,0 +1,7 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Props\Enable in Traffic Attack (All)]
+author=Nehalem
+description=Enable props in Traffic Attack mode
+patch=0,EE,20123C1C,extended,00000000
+

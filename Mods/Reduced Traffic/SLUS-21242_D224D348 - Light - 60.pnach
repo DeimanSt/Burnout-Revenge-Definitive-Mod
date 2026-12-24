@@ -1,0 +1,36 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Re-Balanced\Traffic\Reduced Traffic\Light - 60]
+author=Deiman
+description=Experimental. Race, Road Rage, Burning Lap, Eliminator and Grand Prix. Stock pool only. Projected group limit 60. Choose one. Cold boot. Independent of Traffic Checking.
+patch=1,EE,E0030000,extended,01C10B30
+patch=1,EE,E002FE00,extended,01D9F366
+patch=1,EE,202E3B44,extended,2403003C
+patch=1,EE,202E3B50,extended,2403003C
+patch=1,EE,E0030002,extended,01C10B30
+patch=1,EE,E002FE00,extended,01D9F366
+patch=1,EE,202E3B44,extended,2403003C
+patch=1,EE,202E3B50,extended,2403003C
+patch=1,EE,E0030004,extended,01C10B30
+patch=1,EE,E002FE00,extended,01D9F366
+patch=1,EE,202E3B44,extended,2403003C
+patch=1,EE,202E3B50,extended,2403003C
+patch=1,EE,E0030005,extended,01C10B30
+patch=1,EE,E002FE00,extended,01D9F366
+patch=1,EE,202E3B44,extended,2403003C
+patch=1,EE,202E3B50,extended,2403003C
+patch=1,EE,E0030008,extended,01C10B30
+patch=1,EE,E002FE00,extended,01D9F366
+patch=1,EE,202E3B44,extended,2403003C
+patch=1,EE,202E3B50,extended,2403003C
+patch=1,EE,E0060000,extended,11C10B30
+patch=1,EE,E0050002,extended,11C10B30
+patch=1,EE,E0040004,extended,11C10B30
+patch=1,EE,E0030005,extended,11C10B30
+patch=1,EE,E0020008,extended,11C10B30
+patch=1,EE,202E3B44,extended,90630D47
+patch=1,EE,202E3B50,extended,90630D47
+patch=1,EE,E002FE00,extended,11D9F366
+patch=1,EE,202E3B44,extended,90630D47
+patch=1,EE,202E3B50,extended,90630D47
+

@@ -1,0 +1,7 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Re-Balanced\Traffic\No out of range removal]
+author=Nehalem
+description=Prevent the game to remove out of range crashing traffic
+patch=0,EE,001EC88A,extended,00000000
+

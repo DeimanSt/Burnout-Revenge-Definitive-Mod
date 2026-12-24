@@ -1,0 +1,8 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Performance\60 FPS Menus]
+author=SuperType1/remco
+description=Makes the menus run in 60 FPS.
+patch=1,EE,201125F4,extended,24040001
+patch=1,EE,201125EC,extended,00108002
+

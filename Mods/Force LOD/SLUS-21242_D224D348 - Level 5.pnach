@@ -1,0 +1,9 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Visuals\Force LOD\Level 5]
+author=Nehalem
+description=Force race cars LOD to 5
+patch=0,EE,202D1660,extended,03E00008
+patch=0,EE,202D1664,extended,24020004
+
+

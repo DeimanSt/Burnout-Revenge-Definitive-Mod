@@ -1,0 +1,11 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Re-Balanced\Rivals\AI Crashbreaker - 75 percent]
+author=Deiman
+description=Requires AI Crashbreaker. Raises the chance from 3 in 8 to 6 in 8 for eligible wrecks. Keeps the existing event and takedown filters.
+patch=1,EE,E004F9C0,extended,001EAA30
+patch=1,EE,E0030802,extended,001EAA32
+patch=1,EE,E0020003,extended,000BEA4C
+patch=1,EE,E0012DCE,extended,000BEA4E
+patch=1,EE,200BEA4C,extended,2DCE0006
+

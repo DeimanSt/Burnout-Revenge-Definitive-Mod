@@ -1,0 +1,9 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Props\Props Air Fix]
+author=Nehalem
+description=Driving into props no longer gives air
+patch=0,EE,201FABBC,extended,00000000
+patch=0,EE,201F9D60,extended,4BC4333C
+patch=0,EE,201F9D64,extended,00000000
+

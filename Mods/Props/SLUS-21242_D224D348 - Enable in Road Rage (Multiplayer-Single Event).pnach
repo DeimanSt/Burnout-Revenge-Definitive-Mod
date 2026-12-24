@@ -1,0 +1,7 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Props\Enable in Road Rage (Multiplayer/Single Event)]
+author=Nehalem
+description=Enable props in Multiplayer/Single Event Road Rage
+patch=0,EE,2012648C,extended,00000000
+

@@ -1,0 +1,13 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Re-Balanced\Traffic\Disable Traffic Check - Regular modes only]
+author= 26"DubRims
+description=Disables Traffic Check in Race/Road Rage/Eliminator/Burning Lap ; remains enabled in Traffic Attack and Crash
+patch=1,EE,D1C10B30,extended,04110003
+patch=1,EE,D1C10B30,extended,03110006
+patch=1,EE,2045F138,extended,455AC000
+patch=1,EE,D1C10B30,extended,01010003
+patch=1,EE,2045F138,extended,42960000
+patch=1,EE,D1C10B30,extended,01010006
+patch=1,EE,2045F138,extended,42960000
+

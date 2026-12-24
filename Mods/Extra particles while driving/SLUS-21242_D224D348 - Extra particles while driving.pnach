@@ -1,0 +1,7 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Visuals\Extra particles while driving]
+author=Nehalem
+description=Render all extra particles while driving
+patch=0,EE,202B5334,extended,24030001
+

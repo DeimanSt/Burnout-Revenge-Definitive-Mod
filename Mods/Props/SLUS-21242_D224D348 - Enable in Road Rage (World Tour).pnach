@@ -1,0 +1,7 @@
+gametitle=Burnout Revenge (U) (SLUS-21242)
+
+[Burnout Revenge: Definitive Edition\Props\Enable in Road Rage (World Tour)]
+author=Nehalem
+description=Enable props in World Tour Road Rage
+patch=0,EE,20129FF8,extended,00000000
+
