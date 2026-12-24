@@ -15,7 +15,6 @@ Use the **Cheats** tab in PCSX2 to see the patch options and choose what to enab
 
 - **Rival Class Matching** requires **Single Event Mod**. In Single Event, set **Select Rivals** to **Off**.
 - **AI Crashbreaker - 75 percent** requires the base **AI Crashbreaker** option.
-- Leave **Boost Overheat mechanic** off when using either Limited Lives damage variant.
 - AI Crashbreaker and Rival Class Matching can be combined with **Harder AI → Insane**; they are separate options.
 - Progressive damage is for single player and excludes Road Rage and Crash. Traffic Check remains enabled in Traffic Attack and Crash.
 
